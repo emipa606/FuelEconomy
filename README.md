@@ -40,4 +40,4 @@ GitHub source : https://github.com/alextd/RimWorld-FuelEconomy
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/FuelEconomy?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3546441029) | 1.6, Mod, 1.5, 1.2, 1.3, 1.4, 1.1
+[![Image](https://img.shields.io/github/v/release/emipa606/FuelEconomy?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3546441029) | extended range, transport pods
